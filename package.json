@@ -1,0 +1,9 @@
+{
+  "name": "gerador-curriculo",
+  "version": "1.0.0",
+  "description": "Resume generation system — adapts base resumes to job descriptions",
+  "private": true,
+  "dependencies": {
+    "docx": "^8.5.0"
+  }
+}

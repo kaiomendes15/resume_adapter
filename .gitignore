@@ -1,0 +1,10 @@
+node_modules/
+
+adapted_resumes/*
+!adapted_resumes/README.md
+base_resumes/*
+!base_resumes/README.md
+job_descriptions/*
+!job_descriptions/README.md
+
+review_log.txt
